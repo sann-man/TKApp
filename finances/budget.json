@@ -1,0 +1,18 @@
+{
+    "income": {
+        "Work": 4250
+    }, 
+
+    "expenses": {
+        "Rent": 1600, 
+        "Car payment": 180, 
+        "Car insurance": 200, 
+        "Food": 400, 
+        "Debt payment": 200, 
+        "Phone bill": 35, 
+        "Subscriptions": 100, 
+        "Internet": 65, 
+        "Utilities": 50, 
+        "Gas": 200
+    }
+}
